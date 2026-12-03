@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: DAWI_T2_PUELLES_CALDAS_MEYNER
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/biblioteca?createDatabaseIfNotExist=true}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:60249254}
+  jpa:
+    open-in-view: false
+    show-sql: true
+    hibernate:
+      ddl-auto: update
